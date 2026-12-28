@@ -8,12 +8,26 @@ Painel de vendas em  Python com assistente em linguagem natural: você pergunta 
 
 * **Chat ('Converse com o IAssistente'):** perguntas em português sobre o conjunto de dados, com exibição da ferramenta utilizada para compor a resposta, quando aplicável. 
 
-**Painel:** indicadores e gráficos (imagens/painel_01.png, imagens/painel_02.png) e filtros (imagens/painel_03.png).
+**Painel:** indicadores e gráficos (imagens/painel_01.png, imagens/painel_02.png) 
+
+![alt text](imagens/painel_01.png)
+![alt text](imagens/painel_02.png)
+
+**Painel:** filtros (imagens/painel_03.png).
+
+![alt text](imagens/painel_03.png)
+
 **Chat:** conversa com chat IAssistente (imagens/chat_01.png, imagens/chat_02.png).
+
+![alt text](imagens/chat_01.png)
+![alt text](imagens/chat_02.png)
+
 **Conferência:** painel confirmando a resposta do IAssistente (imagens/check_painel.png).
 
+![alt text](imagens/check_painel.png)
+
 # Origem dos dados:
-Considerando que o desafio não fornece uma base de dados, o projeto cria uma base de dados sintéticos totalmente exclusiva, contendo 10.000 pedidos dentro do período de 2025.
+Considerando que o desafio não fornece uma base de dados, o projeto cria uma base de dados sintéticos própria, contendo 10.000 pedidos dentro do período de 2025.
 
 1. 'src/data_generate.py' gera 'data_raw/sales.csv', incluindo inconsistências como datas inválidas e variações de status. 
 2. 'src/pre_process.py' converte datas, padroniza status, remove daods duplicados, cria 'mes' e 'receita' e salva em 'data/processed/sales.csv', com separador ';' e ',' como decimal. 
