@@ -60,6 +60,7 @@ Exemplos de perguntas ao IAssistente:
 * Filtros no painel: categoria, perído (ano e mês), cidades e canal de compra. 
 * Intenção nova: o chat filtra por período com a ferramenta resumo_periodo, que recebe o mês inicial e o final. 
 * Portfólio: o presente README e prints do projeto funcional.
+* Geração de base de dados sintética.
 
 # Estrutura do projeto:
 
